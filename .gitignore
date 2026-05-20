@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.env
+node-agent/container_manager
+*.o
+a.out
